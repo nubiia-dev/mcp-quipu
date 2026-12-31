@@ -8,6 +8,15 @@ Construido por [Nubiia](https://nubiia.es/open-source/?utm_source=github&utm_med
 
 > **Estado: estable (v1.0.0).** 18 herramientas sobre contactos, facturas, gastos y agregación fiscal. El resto de recursos de la API está mapeado en [`docs/api-map.md`](docs/api-map.md) pero aún no expuesto.
 
+## Pruébalo en Glama
+
+[![nubiia-dev/mcp-quipu MCP server](https://glama.ai/mcp/servers/nubiia-dev/mcp-quipu/badges/score.svg)](https://glama.ai/mcp/servers/nubiia-dev/mcp-quipu)
+
+Este servidor está en [Glama](https://glama.ai/mcp/servers/nubiia-dev/mcp-quipu). Desde su ficha puedes:
+
+- ver sus herramientas y su puntuación de calidad
+- probarlo online con [MCP Inspector](https://glama.ai/mcp/inspector) antes de instalarlo
+
 ## Instalación
 
 ```bash
